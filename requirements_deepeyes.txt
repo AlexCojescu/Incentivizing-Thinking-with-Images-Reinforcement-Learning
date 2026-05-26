@@ -307,7 +307,7 @@ uvicorn==0.34.0
 uvloop==0.21.0
 verl==0.2.0.dev0
 virtualenv==20.27.1
-vllm==0.8.2
+vllm==0.11.0
 wandb==0.19.1
 watchdog==6.0.0
 watchfiles==1.0.3

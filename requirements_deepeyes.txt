@@ -69,7 +69,7 @@ fbgemm_gpu==1.0.0+cu121
 filelock==3.16.1
 flash-attn==2.7.0.post2
 frozendict==2.4.6
-frozenlist==1.5.0
+frozenlist==1.8.0
 fsspec==2024.2.0
 gguf==0.10.0
 gitdb==4.0.12

@@ -203,7 +203,7 @@ py-spy==0.4.0
 pyairports==2.1.1
 pyarrow==17.0.0
 pyasn1==0.6.1
-pyasn1_modules==0.4.1
+pyasn1_modules==0.4.2
 pybind11==2.13.6
 pycosat==0.6.6
 pycountry==24.6.1

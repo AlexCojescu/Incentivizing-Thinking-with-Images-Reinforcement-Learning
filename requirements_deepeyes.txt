@@ -8,7 +8,7 @@ airportsdata==20241001
 alabaster==1.0.0
 alibabacloud_credentials==0.3.6
 alibabacloud-tea==0.4.0
-altair==5.5.0
+altair==6.0.0
 annotated-types==0.7.0
 antlr4-python3-runtime==4.9.3
 anyio==4.8.0
